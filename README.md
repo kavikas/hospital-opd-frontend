@@ -1,70 +1,100 @@
-# Getting Started with Create React App
+# 🏥 Hospital OPD Management System (MERN Stack)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack Hospital Outpatient Department (OPD) Management System designed to streamline hospital workflows including patient registration, doctor management, appointment booking, and real-time queue tracking.
 
-## Available Scripts
+The system provides separate dashboards for **Admin, Doctor, and Patient roles**, ensuring smooth coordination and efficient hospital operations with real-time updates using **Socket.IO**.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 👨‍⚕️ Patient Module
+- User registration and login
+- Profile management
+- Book OPD appointments
+- Department and doctor selection
+- Live queue/token tracking
+- Appointment history
+- Real-time status updates
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🩺 Doctor Module
+- Secure doctor login
+- Dashboard with patient queue
+- Manage consultation workflow
+- Update appointment status (WAITING → IN_PROGRESS → COMPLETED)
+- Add prescription details
+- View completed consultations
 
-### `npm test`
+### 🧑‍💼 Admin Module
+- Admin dashboard with analytics
+- Manage doctors and departments
+- View all appointments and users
+- Monitor hospital operations in real-time
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ⚙️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Frontend:**
+- React.js
+- Context API / Hooks
+- Axios
+- CSS (Custom Healthcare UI)
+- Socket.IO Client
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+**Backend:**
+- Node.js
+- Express.js
+- MongoDB (Mongoose)
+- Socket.IO
+- bcryptjs
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🔄 Real-Time Features
+- Live patient queue updates
+- Instant appointment status changes
+- Real-time doctor-patient synchronization
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🗄️ Database Models
+- User (Admin / Doctor / Patient)
+- Doctor
+- Patient
+- Department
+- Appointment
+- Queue
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧠 System Highlights
+- Role-based access control
+- Load-balanced doctor assignment
+- Token-based queue system
+- Modular MVC backend architecture
+- REST API design
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🎯 Objective
+To digitize hospital OPD operations by reducing manual workload, improving patient management, and enabling real-time hospital workflow tracking.
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🚀 Future Improvements
+- JWT authentication with refresh tokens
+- Email/SMS notifications
+- Payment integration
+- Cloud deployment (Vercel + Render)
+- AI-based doctor recommendation system
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 👨‍💻 Author
+Developed as a MERN stack placement project focused on real-world hospital workflow simulation.
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## ⭐ Show Your Support
+If you like this project, consider giving it a star ⭐ on GitHub.
